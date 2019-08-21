@@ -1,1 +1,1 @@
-Welcome to the bbs wiki!
+To be notified of discussions, click the ![Watch](watch.png) button and select **Watching**.
