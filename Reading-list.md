@@ -1,5 +1,7 @@
 Documents to read and perhaps summarize.
 
+* [Distributed Detection of Tor Directory Authorities Censorship in Mexico](https://tics.site/proceedings/2019a/icn_2019_6_20_38010.pdf), TICS 2019
+* [Early Detection of Censorship Events With Psiphon Network Data](https://tics.site/proceedings/2019a/icn_2019_7_10_38005.pdf), TICS 2019
 * [ICLab: A Global, Longitudinal Internet Censorship Measurement Platform](https://censorbib.nymity.ch/#Niaki2020a), S&P 2020
 * [SiegeBreaker: An SDN Based Practical Decoy Routing System](https://censorbib.nymity.ch/#Sharma2020a), PETS 2020
 * [Running Refraction Networking for Real](https://censorbib.nymity.ch/#VanderSloot2020a), PETS 2020
