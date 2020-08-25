@@ -7,7 +7,6 @@ Documents to read and perhaps summarize.
 * [Running Refraction Networking for Real](https://censorbib.nymity.ch/#VanderSloot2020a), PETS 2020
 * [MoneyMorph: Censorship Resistant Rendezvous using Permissionless Cryptocurrencies](https://censorbib.nymity.ch/#Minaei2020a), PETS 2020
 * [Characterizing Transnational Internet Performance and the Great Bottleneck of China](https://censorbib.nymity.ch/#Zhu2020a), MACS 2020
-* [Detecting and Evading Censorship-in-Depth: A Case Study of Iran's Protocol Filter](https://www.usenix.org/conference/foci20/presentation/bock), FOCI 2020
 * [Slitheen++: Stealth TLS-based Decoy Routing](https://www.usenix.org/conference/foci20/presentation/birtel), FOCI 2020
 * [Turbo Tunnel, a good way to design censorship circumvention protocols](https://www.usenix.org/conference/foci20/presentation/fifield), FOCI 2020
 * [HTTPT: A Probe-Resistant Proxy](https://www.usenix.org/conference/foci20/presentation/frolov), FOCI 2020
