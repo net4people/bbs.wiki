@@ -16,4 +16,3 @@ Documents to read and perhaps summarize.
 * [How China Detects and Blocks Shadowsocks](https://gfw.report/talks/imc20/en/), IMC 2020
 * [Investigating Large Scale HTTPS Interception in Kazakhstan](https://censoredplanet.org/kazakhstan), IMC 2020
 * [Censored Planet: An Internet-wide, Longitudinal Censorship Observatory](https://censoredplanet.org/censoredplanet), CCS 2020
-* [Poking a Hole in the Wall: Efficient Censorship-Resistant Internet Communications by Parasitizing on WebRTC](https://dl.acm.org/doi/10.1145/3372297.3417874), CCS 2020
