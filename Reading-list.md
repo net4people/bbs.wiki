@@ -12,5 +12,4 @@ Documents to read and perhaps summarize.
 * [A Survey of Worldwide Censorship Techniques](https://tools.ietf.org/html/draft-irtf-pearg-censorship), Internet-Draft
 * [Towards a Scalable Censorship-Resistant Overlay Network based on WebRTC Covert Channels](https://www.gsd.inesc-id.pt/~nsantos/papers/barradas_dicg20.pdf), DICG 2020
 * [How China Detects and Blocks Shadowsocks](https://gfw.report/talks/imc20/en/), IMC 2020
-* [Investigating Large Scale HTTPS Interception in Kazakhstan](https://censoredplanet.org/kazakhstan), IMC 2020
 * [Censored Planet: An Internet-wide, Longitudinal Censorship Observatory](https://censoredplanet.org/censoredplanet), CCS 2020
