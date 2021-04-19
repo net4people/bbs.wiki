@@ -3,6 +3,7 @@ Documents to read and perhaps summarize.
 * [Do circumvention tools promote democratic values? Exploring the correlates of anticensorship technology adoption in China](http://gen.lib.rus.ec/scimag/?q=10.1080%2F19331681.2018.1449700), Journal of Information Technology & Politics 2018
   * There is a page for what appears to be [a longer preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2733659) at SSRN, but the PDF links do not work
 * [Distributed Detection of Tor Directory Authorities Censorship in Mexico](https://tics.site/proceedings/2019a/icn_2019_6_20_38010.pdf), TICS 2019
+* [Tithonus: A Bitcoin Based Censorship Resilient System](https://petsymposium.org/2019/files/papers/issue1/popets-2019-0005.pdf)
 * [Running Refraction Networking for Real](https://censorbib.nymity.ch/#VanderSloot2020a), PETS 2020
 * [MoneyMorph: Censorship Resistant Rendezvous using Permissionless Cryptocurrencies](https://censorbib.nymity.ch/#Minaei2020a), PETS 2020
 * [Characterizing Transnational Internet Performance and the Great Bottleneck of China](https://censorbib.nymity.ch/#Zhu2020a), MACS 2020
