@@ -5,7 +5,6 @@ Documents to read and perhaps summarize.
 * [Distributed Detection of Tor Directory Authorities Censorship in Mexico](https://tics.site/proceedings/2019a/icn_2019_6_20_38010.pdf), TICS 2019
 * [Tithonus: A Bitcoin Based Censorship Resilient System](https://petsymposium.org/2019/files/papers/issue1/popets-2019-0005.pdf), PETS 2019
 * [Running Refraction Networking for Real](https://censorbib.nymity.ch/#VanderSloot2020a), PETS 2020
-* [MoneyMorph: Censorship Resistant Rendezvous using Permissionless Cryptocurrencies](https://censorbib.nymity.ch/#Minaei2020a), PETS 2020
 * [Characterizing Transnational Internet Performance and the Great Bottleneck of China](https://censorbib.nymity.ch/#Zhu2020a), MACS 2020
 * [Turbo Tunnel, a good way to design censorship circumvention protocols](https://www.usenix.org/conference/foci20/presentation/fifield), FOCI 2020
 * [Come as You Are: Helping Unmodified Clients Bypass Censorship with Server-side Evasion](https://geneva.cs.umd.edu/papers/come-as-you-are.pdf), SIGCOMM 2020
