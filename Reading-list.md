@@ -15,4 +15,5 @@ Documents to read and perhaps summarize.
 * [Towards a Scalable Censorship-Resistant Overlay Network based on WebRTC Covert Channels](https://www.gsd.inesc-id.pt/~nsantos/papers/barradas_dicg20.pdf), DICG 2020
 * [How China Detects and Blocks Shadowsocks](https://gfw.report/talks/imc20/en/), IMC 2020
 * [Censored Planet: An Internet-wide, Longitudinal Censorship Observatory](https://censoredplanet.org/censoredplanet), CCS 2020
+* [Measuring DoT/DoH Blocking Using OONI Probe: a Preliminary Study](https://www.ndss-symposium.org/ndss-paper/auto-draft-123/), DNS Privacy Workshop 2021
 * [Domain Shadowing: Leveraging Content Delivery Networks for Robust Blocking-Resistant Communications](https://www.usenix.org/conference/usenixsecurity21/presentation/wei), USENIX Security 2021
