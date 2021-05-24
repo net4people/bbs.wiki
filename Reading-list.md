@@ -16,3 +16,4 @@ Documents to read and perhaps summarize.
 * [Censored Planet: An Internet-wide, Longitudinal Censorship Observatory](https://censoredplanet.org/censoredplanet), CCS 2020
 * [Measuring DoT/DoH Blocking Using OONI Probe: a Preliminary Study](https://www.ndss-symposium.org/ndss-paper/auto-draft-123/), DNS Privacy Workshop 2021
 * [Clairvoyance: Inferring Blocklist Use on the Internet](https://censorbib.nymity.ch/#Li2021a)
+* [Too Close for Comfort: Morasses of (Anti-) Censorship in the Era of CDNs](https://petsymposium.org/2021/files/papers/issue2/popets-2021-0023.pdf)
