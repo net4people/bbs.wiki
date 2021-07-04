@@ -16,4 +16,5 @@ Documents to read and perhaps summarize.
 * [Measuring DoT/DoH Blocking Using OONI Probe: a Preliminary Study](https://www.ndss-symposium.org/ndss-paper/auto-draft-123/), DNS Privacy Workshop 2021
 * [Clairvoyance: Inferring Blocklist Use on the Internet](https://censorbib.nymity.ch/#Li2021a), PAM 2021
 * [Too Close for Comfort: Morasses of (Anti-) Censorship in the Era of CDNs](https://petsymposium.org/2021/files/papers/issue2/popets-2021-0023.pdf), PETS 2021
+* [A First Look at Private Communications in Video Games using Visual Features](https://petsymposium.org/2021/files/papers/issue3/popets-2021-0055.pdf), PETS 2021
 * [Defeating DNN-Based Traffic Analysis Systems in Real-Time With Blind Adversarial Perturbations](https://www.usenix.org/conference/usenixsecurity21/presentation/nasr), USENIX Security 2021
