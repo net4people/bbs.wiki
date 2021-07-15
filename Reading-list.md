@@ -18,3 +18,4 @@ Documents to read and perhaps summarize.
 * [Too Close for Comfort: Morasses of (Anti-) Censorship in the Era of CDNs](https://petsymposium.org/2021/files/papers/issue2/popets-2021-0023.pdf), PETS 2021
 * [A First Look at Private Communications in Video Games using Visual Features](https://petsymposium.org/2021/files/papers/issue3/popets-2021-0055.pdf), PETS 2021
 * [Defeating DNN-Based Traffic Analysis Systems in Real-Time With Blind Adversarial Perturbations](https://www.usenix.org/conference/usenixsecurity21/presentation/nasr), USENIX Security 2021
+* [Meteor: Cryptographically Secure Steganography for Realistic Distributions](https://eprint.iacr.org/2021/686), CCS 2021
