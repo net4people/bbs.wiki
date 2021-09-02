@@ -21,4 +21,9 @@ Documents to read and perhaps summarize.
 * [How Great is the Great Firewall? Measuring China's DNS Censorship](https://www.usenix.org/conference/usenixsecurity21/presentation/hoang), USENIX Security 2021
 * [Balboa: Bobbing and Weaving around Network Censorship](https://www.usenix.org/conference/usenixsecurity21/presentation/rosen), USENIX Security 2021
 * [Weaponizing Middleboxes for TCP Reflected Amplification](https://www.usenix.org/conference/usenixsecurity21/presentation/bock), USENIX Security 2021
+* [Even Censors Have a Backup: Examining China's Double HTTPS Censorship Middleboxes](https://dl.acm.org/doi/10.1145/3473604.3474559), ACM FOCI 2021
+* [Measuring QQMail's automated email censorship in China](https://dl.acm.org/doi/10.1145/3473604.3474560), ACM FOCI 2021
+* [A multi-perspective view of Internet censorship in Myanmar](https://dl.acm.org/doi/10.1145/3473604.3474562), ACM FOCI 2021
+* [Exploring Simple Detection Techniques for DNS-over-HTTPS Tunnels](https://dl.acm.org/doi/10.1145/3473604.3474563), ACM FOCI 2021
+* [BlindTLS: Circumventing TLS-based HTTPS censorship](https://dl.acm.org/doi/10.1145/3473604.3474564), ACM FOCI 2021
 * [Meteor: Cryptographically Secure Steganography for Realistic Distributions](https://eprint.iacr.org/2021/686), CCS 2021
