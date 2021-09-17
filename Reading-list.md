@@ -21,6 +21,7 @@ Documents to read and perhaps summarize.
 * [How Great is the Great Firewall? Measuring China's DNS Censorship](https://www.usenix.org/conference/usenixsecurity21/presentation/hoang), USENIX Security 2021
 * [Balboa: Bobbing and Weaving around Network Censorship](https://www.usenix.org/conference/usenixsecurity21/presentation/rosen), USENIX Security 2021
 * [Weaponizing Middleboxes for TCP Reflected Amplification](https://www.usenix.org/conference/usenixsecurity21/presentation/bock), USENIX Security 2021
+* [Your Censor is My Censor: Weaponizing Censorship Infrastructure for Availability Attacks](https://geneva.cs.umd.edu/papers/woot21-weaponizing-availability.pdf), IEEE WOOT 2021
 * [Even Censors Have a Backup: Examining China's Double HTTPS Censorship Middleboxes](https://dl.acm.org/doi/10.1145/3473604.3474559), ACM FOCI 2021
 * [Measuring QQMail's automated email censorship in China](https://dl.acm.org/doi/10.1145/3473604.3474560), ACM FOCI 2021
 * [A multi-perspective view of Internet censorship in Myanmar](https://dl.acm.org/doi/10.1145/3473604.3474562), ACM FOCI 2021
