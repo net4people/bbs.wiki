@@ -15,7 +15,6 @@ Documents to read and perhaps summarize.
 * [Censored Planet: An Internet-wide, Longitudinal Censorship Observatory](https://censoredplanet.org/censoredplanet), CCS 2020
 * [Measuring DoT/DoH Blocking Using OONI Probe: a Preliminary Study](https://www.ndss-symposium.org/ndss-paper/auto-draft-123/), DNS Privacy Workshop 2021
 * [Clairvoyance: Inferring Blocklist Use on the Internet](https://censorbib.nymity.ch/#Li2021a), PAM 2021
-* [Too Close for Comfort: Morasses of (Anti-) Censorship in the Era of CDNs](https://petsymposium.org/2021/files/papers/issue2/popets-2021-0023.pdf), PETS 2021
 * [A First Look at Private Communications in Video Games using Visual Features](https://petsymposium.org/2021/files/papers/issue3/popets-2021-0055.pdf), PETS 2021
 * [Defeating DNN-Based Traffic Analysis Systems in Real-Time With Blind Adversarial Perturbations](https://www.usenix.org/conference/usenixsecurity21/presentation/nasr), USENIX Security 2021
 * [How Great is the Great Firewall? Measuring China's DNS Censorship](https://www.usenix.org/conference/usenixsecurity21/presentation/hoang), USENIX Security 2021
@@ -26,5 +25,4 @@ Documents to read and perhaps summarize.
 * [Measuring QQMail's automated email censorship in China](https://dl.acm.org/doi/10.1145/3473604.3474560), ACM FOCI 2021
 * [A multi-perspective view of Internet censorship in Myanmar](https://dl.acm.org/doi/10.1145/3473604.3474562), ACM FOCI 2021
 * [Exploring Simple Detection Techniques for DNS-over-HTTPS Tunnels](https://dl.acm.org/doi/10.1145/3473604.3474563), ACM FOCI 2021
-* [BlindTLS: Circumventing TLS-based HTTPS censorship](https://dl.acm.org/doi/10.1145/3473604.3474564), ACM FOCI 2021
 * [Meteor: Cryptographically Secure Steganography for Realistic Distributions](https://eprint.iacr.org/2021/686), CCS 2021
