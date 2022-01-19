@@ -22,3 +22,4 @@ Documents to read and perhaps summarize.
 * [Even Censors Have a Backup: Examining China's Double HTTPS Censorship Middleboxes](https://dl.acm.org/doi/10.1145/3473604.3474559), ACM FOCI 2021
 * [A multi-perspective view of Internet censorship in Myanmar](https://dl.acm.org/doi/10.1145/3473604.3474562), ACM FOCI 2021
 * [Meteor: Cryptographically Secure Steganography for Realistic Distributions](https://dl.acm.org/doi/10.1145/3460120.3484550), CCS 2021, also longer [IACR eprint](https://eprint.iacr.org/2021/686)
+* [Web censorship measurements of HTTP/3 over QUIC](https://dl.acm.org/doi/abs/10.1145/3487552.3487836), ACM IMC 2021
