@@ -16,9 +16,10 @@ Documents to read and perhaps summarize.
 * [Clairvoyance: Inferring Blocklist Use on the Internet](https://censorbib.nymity.ch/#Li2021a), PAM 2021
 * [Defeating DNN-Based Traffic Analysis Systems in Real-Time With Blind Adversarial Perturbations](https://www.usenix.org/conference/usenixsecurity21/presentation/nasr), USENIX Security 2021
 * [How Great is the Great Firewall? Measuring China's DNS Censorship](https://www.usenix.org/conference/usenixsecurity21/presentation/hoang), USENIX Security 2021
-* [Balboa: Bobbing and Weaving around Network Censorship](https://www.usenix.org/conference/usenixsecurity21/presentation/rosen), USENIX Security 2021
-* [Weaponizing Middleboxes for TCP Reflected Amplification](https://www.usenix.org/conference/usenixsecurity21/presentation/bock), USENIX Security 2021
 * [Your Censor is My Censor: Weaponizing Censorship Infrastructure for Availability Attacks](https://geneva.cs.umd.edu/papers/woot21-weaponizing-availability.pdf), IEEE WOOT 2021
 * [Even Censors Have a Backup: Examining China's Double HTTPS Censorship Middleboxes](https://dl.acm.org/doi/10.1145/3473604.3474559), ACM FOCI 2021
 * [A multi-perspective view of Internet censorship in Myanmar](https://dl.acm.org/doi/10.1145/3473604.3474562), ACM FOCI 2021
 * [Web censorship measurements of HTTP/3 over QUIC](https://dl.acm.org/doi/abs/10.1145/3487552.3487836), ACM IMC 2021
+* [Chinese Wall or Swiss Cheese? Keyword filtering in the Great Firewall of China](https://censorbib.nymity.ch/#Rambert2021a), ACM WWW 2021
+* [Understanding the Impact of Encrypted DNS on Internet Censorship](https://shhaos.github.io/papers/www21-DoE.pdf), ACM WWW 2021
+* [Understanding the Practices of Global Censorship through Accurate, End-to-End Measurements](https://shhaos.github.io/papers/sigmetrics22.pdf), ACM SIGMETRICS 2022
