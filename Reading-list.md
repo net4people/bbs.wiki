@@ -19,7 +19,6 @@ Documents to read and perhaps summarize.
 * [Your Censor is My Censor: Weaponizing Censorship Infrastructure for Availability Attacks](https://geneva.cs.umd.edu/papers/woot21-weaponizing-availability.pdf), IEEE WOOT 2021
 * [Even Censors Have a Backup: Examining China's Double HTTPS Censorship Middleboxes](https://dl.acm.org/doi/10.1145/3473604.3474559), ACM FOCI 2021
 * [A multi-perspective view of Internet censorship in Myanmar](https://dl.acm.org/doi/10.1145/3473604.3474562), ACM FOCI 2021
-* [Web censorship measurements of HTTP/3 over QUIC](https://dl.acm.org/doi/abs/10.1145/3487552.3487836), ACM IMC 2021
 * [Chinese Wall or Swiss Cheese? Keyword filtering in the Great Firewall of China](https://censorbib.nymity.ch/#Rambert2021a), ACM WWW 2021
 * [Understanding the Impact of Encrypted DNS on Internet Censorship](https://shhaos.github.io/papers/www21-DoE.pdf), ACM WWW 2021
 * [Understanding the Practices of Global Censorship through Accurate, End-to-End Measurements](https://shhaos.github.io/papers/sigmetrics22.pdf), ACM SIGMETRICS 2022
