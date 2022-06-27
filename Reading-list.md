@@ -24,3 +24,4 @@ Documents to read and perhaps summarize.
 * [Understanding the Impact of Encrypted DNS on Internet Censorship](https://shhaos.github.io/papers/www21-DoE.pdf), ACM WWW 2021
 * [Understanding the Practices of Global Censorship through Accurate, End-to-End Measurements](https://shhaos.github.io/papers/sigmetrics22.pdf), ACM SIGMETRICS 2022
 * [In-Depth Evaluation of the Impact of National-Level DNS Filtering on DNS Resolvers over Space and Time](https://www.mdpi.com/2079-9292/11/8/1276/htm), *Electronics* 2022
+* [OpenVPN is Open to VPN Fingerprinting](https://www.usenix.org/conference/usenixsecurity22/presentation/xue-diwen), USENIX Security 2022
