@@ -26,3 +26,4 @@ Documents to read and perhaps summarize.
 * [In-Depth Evaluation of the Impact of National-Level DNS Filtering on DNS Resolvers over Space and Time](https://www.mdpi.com/2079-9292/11/8/1276/htm), *Electronics* 2022
 * [OpenVPN is Open to VPN Fingerprinting](https://www.usenix.org/conference/usenixsecurity22/presentation/xue-diwen), USENIX Security 2022
 * [OUStralopithecus: Overt User Simulation for Censorship Circumvention](https://dl.acm.org/doi/10.1145/3463676.3485604), WPES 2021
+* [Locating and Examining Censorship Devices](https://censoredplanet.org/censorship-devices), CoNEXT 2022
