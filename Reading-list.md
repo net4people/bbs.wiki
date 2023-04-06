@@ -27,3 +27,8 @@ Documents to read and perhaps summarize.
 * [OpenVPN is Open to VPN Fingerprinting](https://www.usenix.org/conference/usenixsecurity22/presentation/xue-diwen), USENIX Security 2022
 * [OUStralopithecus: Overt User Simulation for Censorship Circumvention](https://dl.acm.org/doi/10.1145/3463676.3485604), WPES 2021
 * [Locating and Examining Censorship Devices](https://censoredplanet.org/censorship-devices), CoNEXT 2022
+* [Security Notions for Fully Encrypted Protocols](https://censorbib.nymity.ch/#Fenske2023a), FOCI 2023
+* [Chasing Shadows: A security analysis of the ShadowTLS proxy](https://censorbib.nymity.ch/#Wang2023a), FOCI 2023
+* [CensorWatch: On the Implementation of Online Censorship in India](https://censorbib.nymity.ch/#Katira2023a), FOCI 2023
+* [Advancing the Art of Censorship Data Analysis](https://censorbib.nymity.ch/#Raman2023a), FOCI 2023
+* [Lox: Protecting the Social Graph in Bridge Distribution](https://censorbib.nymity.ch/#Tulloch2023a), PETS 2023
