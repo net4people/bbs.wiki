@@ -32,3 +32,4 @@ Documents to read and perhaps summarize.
 * [CensorWatch: On the Implementation of Online Censorship in India](https://censorbib.nymity.ch/#Katira2023a), FOCI 2023
 * [Advancing the Art of Censorship Data Analysis](https://censorbib.nymity.ch/#Raman2023a), FOCI 2023
 * [Lox: Protecting the Social Graph in Bridge Distribution](https://censorbib.nymity.ch/#Tulloch2023a), PETS 2023
+* [Measuring and Evading Turkmenistan's Internet Censorship](https://dl.acm.org/doi/10.1145/3543507.3583189), WWW 2023
