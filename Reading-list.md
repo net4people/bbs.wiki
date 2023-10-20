@@ -2,6 +2,7 @@ Documents to read and perhaps summarize.
 
 * [Do circumvention tools promote democratic values? Exploring the correlates of anticensorship technology adoption in China](http://gen.lib.rus.ec/scimag/?q=10.1080%2F19331681.2018.1449700), Journal of Information Technology & Politics 2018
   * There is a page for what appears to be [a longer preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2733659) at SSRN, but the PDF links do not work
+* [The unbalancing act: proxy preservation for censorship resistance systems](https://open.library.ubc.ca/soa/cIRcle/collections/ubctheses/24/items/1.0378365), MS thesis 2019
 * [Distributed Detection of Tor Directory Authorities Censorship in Mexico](https://tics.site/proceedings/2019a/icn_2019_6_20_38010.pdf), TICS 2019
 * [Tithonus: A Bitcoin Based Censorship Resilient System](https://petsymposium.org/2019/files/papers/issue1/popets-2019-0005.pdf), PETS 2019
 * [Turbo Tunnel, a good way to design censorship circumvention protocols](https://www.usenix.org/conference/foci20/presentation/fifield), FOCI 2020
