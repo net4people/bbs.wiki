@@ -35,3 +35,4 @@ Documents to read and perhaps summarize.
 * [Security Foundations for Application-Based Covert Communication Channels](https://www.computer.org/csdl/proceedings-article/sp/2022/131600b527/1FlQE9n5omA) IEEE S&P 2022
 * [TELEPATH: A Minecraft-based Covert Communication System](https://www.computer.org/csdl/proceedings-article/sp/2023/933600c223/1NrbZxV3t60), IEEE S&P 2023
 * [Estimating the Cost of Internet Censorship in China: Evidence from a Gamified Remote Platform](https://www.mdpi.com/2673-5172/4/2/27), *Journalism and Media* 2023
+* [NetShuffle: Circumventing Censorship with Shuffle Proxies at the Edge](https://personal.benujcich.georgetown.domains/papers/24_SP.pdf), IEEE S&P 2024
