@@ -36,3 +36,4 @@ Documents to read and perhaps summarize.
 * [TELEPATH: A Minecraft-based Covert Communication System](https://www.computer.org/csdl/proceedings-article/sp/2023/933600c223/1NrbZxV3t60), IEEE S&P 2023
 * [Estimating the Cost of Internet Censorship in China: Evidence from a Gamified Remote Platform](https://www.mdpi.com/2673-5172/4/2/27), *Journalism and Media* 2023
 * [NetShuffle: Circumventing Censorship with Shuffle Proxies at the Edge](https://personal.benujcich.georgetown.domains/papers/24_SP.pdf), IEEE S&P 2024
+* [Global, Passive Detection of Connection Tampering](https://research.cloudflare.com/publications/SundaraRaman2023/), SIGCOMM 2023
