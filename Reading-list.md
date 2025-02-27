@@ -31,7 +31,6 @@ Documents to read and perhaps summarize.
 * [Chasing Shadows: A security analysis of the ShadowTLS proxy](https://censorbib.nymity.ch/#Wang2023a), FOCI 2023
 * [CensorWatch: On the Implementation of Online Censorship in India](https://censorbib.nymity.ch/#Katira2023a), FOCI 2023
 * [Advancing the Art of Censorship Data Analysis](https://censorbib.nymity.ch/#Raman2023a), FOCI 2023
-* [Lox: Protecting the Social Graph in Bridge Distribution](https://censorbib.nymity.ch/#Tulloch2023a), PETS 2023
 * [Security Foundations for Application-Based Covert Communication Channels](https://www.computer.org/csdl/proceedings-article/sp/2022/131600b527/1FlQE9n5omA) IEEE S&P 2022
 * [TELEPATH: A Minecraft-based Covert Communication System](https://www.computer.org/csdl/proceedings-article/sp/2023/933600c223/1NrbZxV3t60), IEEE S&P 2023
 * [Estimating the Cost of Internet Censorship in China: Evidence from a Gamified Remote Platform](https://www.mdpi.com/2673-5172/4/2/27), *Journalism and Media* 2023
