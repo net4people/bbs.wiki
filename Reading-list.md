@@ -37,3 +37,9 @@ Documents to read and perhaps summarize.
 * [Estimating the Cost of Internet Censorship in China: Evidence from a Gamified Remote Platform](https://www.mdpi.com/2673-5172/4/2/27), *Journalism and Media* 2023
 * [NetShuffle: Circumventing Censorship with Shuffle Proxies at the Edge](https://personal.benujcich.georgetown.domains/papers/24_SP.pdf), IEEE S&P 2024
 * [Global, Passive Detection of Connection Tampering](https://research.cloudflare.com/publications/SundaraRaman2023/), SIGCOMM 2023
+* [1-800-Censorship: Analyzing internet censorship data using the Internet Yellow Pages](https://www.petsymposium.org/foci/2025/foci-2025-0007.php), FOCI 2025
+* [Encrypted Client Hello (ECH) in Censorship Circumvention](https://www.petsymposium.org/foci/2025/foci-2025-0016.php)
+* [Fingerprint-resistant DTLS for usage in Snowflake](https://www.petsymposium.org/foci/2025/foci-2025-0006.php)
+* [An Improved BGP Internet Graph for Optimizing Refraction Proxy Placement](https://www.petsymposium.org/foci/2025/foci-2025-0006.php)
+* [A Case for Machine-Checked Verification of Circumvention Systems](https://www.petsymposium.org/foci/2025/foci-2025-0013.php)
+* [CenPush: Blocking-Resistant Control Channel Using Push Notifications](https://petsymposium.org/popets/2025/popets-2025-0153.php), PETS 2025
